@@ -21,7 +21,7 @@ def convert(lat, lon):
     return geoString
 
 coordsFloat = sys.argv[1]
-lat, lon = [float(x) for x in coordsFloat.split(" | ")]
+lat, lon = [float(x) for x in coordsFloat.split(",")]
 
 print()
 print(convert(lat, lon))
